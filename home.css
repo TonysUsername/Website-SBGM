@@ -299,4 +299,66 @@ body {
         width: 100%;
         justify-content: center;
     }
+    <!-- ==================== CTA BANNER (above footer) ==================== -->
+    <section class="cta-banner">
+        <div class="cta-container">
+            <!-- Edit the banner heading here -->
+            <h2>Ready to grow your business?</h2>
+            <!-- Edit button text and link here -->
+            <a href="contact.html" class="cta-button">Request a quote</a>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="footer-container">
+
+            <!-- Column 1: Brand, tagline, and contact info -->
+            <div class="footer-brand">
+                <div class="logo">
+                    <div class="logo-icon">SGBM</div>
+                    <span>BusinessPro</span>
+                </div>
+                <!-- Edit your tagline here -->
+                <p class="footer-tagline">Innovative solutions to help your business grow with confidence.</p>
+
+                <!-- Edit your email and phone number here -->
+                <ul class="footer-contact">
+                    <li>
+                        <span class="contact-label">Email</span>
+                        <a href="mailto:info@yourbusiness.com">info@yourbusiness.com</a>
+                    </li>
+                    <li>
+                        <span class="contact-label">Phone</span>
+                        <a href="tel:+15551234567">(555) 123-4567</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Column 2: Company links -->
+            <div class="footer-column">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Services links (rename these to your real services) -->
+            <div class="footer-column">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="services.html">Service One</a></li>
+                    <li><a href="services.html">Service Two</a></li>
+                    <li><a href="services.html">Service Three</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Bottom copyright bar (year fills in automatically via home.js) -->
+        <div class="footer-bottom">
+            <p>&copy; <span id="current-year"></span> BusinessPro. All rights reserved.</p>
+        </div>
+    </footer>
 }

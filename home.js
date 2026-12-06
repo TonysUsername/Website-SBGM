@@ -81,3 +81,8 @@ window.addEventListener('scroll', () => {
     }
 });
 */
+// ==================== FOOTER: AUTO-UPDATE COPYRIGHT YEAR ====================
+const yearSpan = document.getElementById('current-year');
+if (yearSpan) {
+    yearSpan.textContent = new Date().getFullYear();
+}
