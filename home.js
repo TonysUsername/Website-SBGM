@@ -86,3 +86,48 @@ const yearSpan = document.getElementById('current-year');
 if (yearSpan) {
     yearSpan.textContent = new Date().getFullYear();
 }
+
+// ===== Quote popup =====
+const quoteModal = document.getElementById('quote-modal');
+const quoteForm = document.getElementById('quote-form');
+
+function openQuote() {
+    quoteModal.classList.add('open');
+    quoteModal.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('modal-open');
+}
+
+function closeQuote() {
+    quoteModal.classList.remove('open');
+    quoteModal.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('modal-open');
+}
+
+// Open from any button with class "open-quote"
+document.querySelectorAll('.open-quote').forEach(function (btn) {
+    btn.addEventListener('click', function (e) {
+        e.preventDefault();
+        openQuote();
+    });
+});
+
+// Close with the X button
+document.getElementById('modal-close').addEventListener('click', closeQuote);
+
+// Close by clicking the dark area outside the form
+quoteModal.addEventListener('click', function (e) {
+    if (e.target === quoteModal) closeQuote();
+});
+
+// Close with the Escape key
+document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeQuote();
+});
+
+// Handle submit (see note below)
+quoteForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    alert('Thanks! We received your request and will be in touch soon.');
+    quoteForm.reset();
+    closeQuote();
+});

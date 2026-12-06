@@ -23,6 +23,9 @@
             <li><a href="aboutUs.html">About Us</a></li>
             <li><a href="contact.html">Contact</a></li>
             <li><a href="#quote" class="nav-cta">Get a Quote →</a></li>
+            <a href="contact.html" class="cta-button open-quote">Request a quote</a>
+            <a href="contact.html" class="btn btn-primary open-quote">Get Your Free Quote <span class="arrow">→</span></a>
+            <a href="contact.html" class="nav-cta open-quote">Get a Quote →</a>
         </ul>
     </nav>
 
@@ -117,6 +120,59 @@
             <p>&copy; <span id="current-year"></span> BusinessPro. All rights reserved.</p>
         </div>
     </footer>
+
+<!-- ==================== QUOTE REQUEST POPUP ==================== -->
+<div class="modal-overlay" id="quote-modal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-labelledby="modal-title">
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close form">&times;</button>
+
+        <h2 id="modal-title">Request a Quote</h2>
+        <p class="modal-subtitle">Tell us a little about your property and we'll get back to you.</p>
+
+        <form id="quote-form">
+            <!-- Each question is one .form-group. Copy, paste, and edit the label/name to add more. -->
+            <div class="form-group">
+                <label for="q-name">Your Name</label>
+                <input type="text" id="q-name" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="q-company">Company Name</label>
+                <input type="text" id="q-company" name="company">
+            </div>
+
+            <div class="form-group">
+                <label for="q-address">Property Address</label>
+                <input type="text" id="q-address" name="address" required>
+            </div>
+
+            <div class="form-group">
+                <label for="q-email">Email</label>
+                <input type="email" id="q-email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="q-phone">Phone</label>
+                <input type="tel" id="q-phone" name="phone">
+            </div>
+
+            <!-- Service type: checkboxes let them pick more than one -->
+            <fieldset class="form-group">
+                <legend>Type of Service</legend>
+                <label class="option"><input type="checkbox" name="service" value="Sweeping"> Sweeping</label>
+                <label class="option"><input type="checkbox" name="service" value="Hauling Trash"> Hauling Trash</label>
+                <label class="option"><input type="checkbox" name="service" value="Bag Changing"> Bag Changing</label>
+            </fieldset>
+
+            <div class="form-group">
+                <label for="q-extra">Question 7 (edit me)</label>
+                <textarea id="q-extra" name="extra" rows="3"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Submit Request</button>
+        </form>
+    </div>
+</div>
     <!-- Link to external JavaScript file -->
     <script src="home.js"></script>
 </body>
